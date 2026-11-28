@@ -5,53 +5,59 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="Carlos Nieto — IT Service Delivery Lead. 15+ years across service delivery, identity, endpoints, vendor management, and compliance." />
   <title>Carlos Nieto — IT Service Delivery Lead</title>
+  <meta property="og:title" content="Carlos Nieto — IT Service Delivery Lead" />
+  <meta property="og:description" content="IT operations leader specializing in service delivery, identity and access, endpoints, vendor management, and compliance." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="theme-color" content="#101619" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
   <!-- ============ NAV ============ -->
   <header class="nav">
     <div class="nav-inner">
       <a href="#top" class="brand">
-        <span class="brand-mark">&lt;/&gt;</span>
+        <span class="brand-mark" aria-hidden="true">CN</span>
         <span class="brand-name">Carlos Nieto</span>
       </a>
-      <nav class="nav-links" aria-label="Primary">
+      <nav id="primary-navigation" class="nav-links" aria-label="Primary">
         <a href="#about">About</a>
-        <a href="#skills">Skills</a>
         <a href="#projects">Highlights</a>
+        <a href="#skills">Skills</a>
         <a href="#side-projects">Side projects</a>
         <a href="#experience">Experience</a>
         <a href="#certifications">Certifications</a>
         <a href="#contact">Contact</a>
       </nav>
-      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-controls="primary-navigation" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
     </div>
   </header>
 
-  <main id="top">
+  <main id="main-content">
     <!-- ============ HERO ============ -->
-    <section class="hero">
+    <section id="top" class="hero">
       <div class="hero-bg" aria-hidden="true"></div>
       <div class="container hero-inner">
-        <p class="hero-eyebrow">IT Service Delivery &middot; Identity &middot; Endpoints &middot; Compliance</p>
-        <h1 class="hero-title">
-          Hi, I'm <span class="accent">Carlos Nieto</span>.<br />
-          I lead the IT operations that keep companies running &mdash; quietly and reliably.
-        </h1>
+        <h1 class="hero-title">Carlos Nieto</h1>
+        <p class="hero-role">IT Service Delivery Lead</p>
         <p class="hero-sub">
-          IT Service Delivery Lead with 15+ years of experience across service desk operations,
-          identity &amp; access management, endpoint and asset management, vendor and license
-          administration, and audit/compliance support. I'm the operational bridge between
-          IT, Security, HR, Engineering, Finance, and the business.
+          Leading service delivery, identity, endpoints, and compliance for remote and
+          hybrid organizations.
         </p>
         <div class="hero-cta">
           <a href="#projects" class="btn btn-primary">See highlights</a>
           <a href="#contact" class="btn btn-ghost">Get in touch</a>
+        </div>
+        <div class="hero-stats" aria-label="Career highlights">
+          <div><strong>15+</strong><span>Years of IT experience</span></div>
+          <div><strong>20+</strong><span>Vendor contracts managed</span></div>
+          <div><strong>Six-figure</strong><span>Annual SaaS savings</span></div>
         </div>
       </div>
     </section>
@@ -61,21 +67,16 @@
       <div class="container grid-2">
         <div>
           <p class="section-eyebrow">About</p>
-          <h2 class="section-title">A bit about me</h2>
+          <h2 class="section-title">About me</h2>
           <p>
-            I run the operational side of IT &mdash; service delivery, identity and access,
-            endpoint management, audit and compliance, and vendor/SaaS optimization &mdash;
-            for fully remote and hybrid organizations. I've spent the last several years
-            leading service delivery for a high-volume environment while keeping ISO 27001
-            and Cyber Essentials Plus controls audit-ready.
+            I lead IT operations across service delivery, identity and access, endpoint
+            management, vendor optimization, and compliance. I work across IT, Security,
+            HR, Engineering, Finance, and the business to support reliable operations.
           </p>
           <p>
-            My background spans roles as a Senior Solutions Engineer (Jamf, Intune, Okta),
-            a Senior Collaboration Engineer at a global consumer-tech company (G Suite, O365,
-            Slack, Zoom), and a Senior Technical Analyst at a major media organization
-            supporting flagship editorial brands. I care about clear processes, runbooks
-            over heroics, and shipping improvements that make the next on-call shift quieter
-            than the last one.
+            My background includes solutions engineering, collaboration platforms, and
+            enterprise support. I value clear processes, practical runbooks, and improvements
+            that make IT services more dependable.
           </p>
         </div>
         <ul class="info-list">
@@ -86,8 +87,106 @@
       </div>
     </section>
 
+    <!-- ============ HIGHLIGHTS / ACCOMPLISHMENTS ============ -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <p class="section-eyebrow">Selected accomplishments</p>
+        <h2 class="section-title">Selected highlights</h2>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-tag">Service Delivery</div>
+            <h3>High-volume IT service operations</h3>
+            <p>
+              Lead a high-volume service desk, personally resolving thousands of IT
+              and infrastructure tickets each year while supporting a team handling
+              many thousands more.
+            </p>
+            <ul class="project-meta">
+              <li>Jira SM</li><li>SLA</li><li>Okta</li><li>Jamf</li>
+            </ul>
+            <p class="project-impact">
+              <strong>Impact:</strong>
+              No service disruption during two major program launches.<br />
+              Decommissioned legacy applications, including migration to a new HRIS.
+            </p>
+          </article>
+
+          <article class="project-card">
+            <div class="project-tag">Vendor &amp; Cost</div>
+            <h3>Vendor &amp; license optimization</h3>
+            <p>
+              Manage renewals for 20+ SaaS contracts, partnering with Finance and business
+              owners on license reductions, contract review, and tool rationalization.
+            </p>
+            <ul class="project-meta">
+              <li>Renewals</li><li>Procurement</li><li>SaaS</li>
+            </ul>
+            <p class="project-impact"><strong>Impact:</strong> Six-figure annual SaaS savings without losing capability.</p>
+          </article>
+
+          <article class="project-card">
+            <div class="project-tag">Identity &amp; Access</div>
+            <h3>Identity &amp; access governance</h3>
+            <p>
+              Drove SSO enforcement, device-trust rollouts, and stale-account removal
+              across core platforms. Manage access administration and quarterly reviews
+              for tier-1 applications.
+            </p>
+            <ul class="project-meta">
+              <li>Okta</li><li>Entra ID</li><li>SAML</li><li>OIDC</li><li>SCIM</li><li>Device Trust</li><li>LDAP</li><li>Active Directory</li>
+            </ul>
+            <p class="project-impact"><strong>Impact:</strong> Closed long-standing access-control gaps.</p>
+          </article>
+
+          <article class="project-card">
+            <div class="project-tag">Compliance &amp; Audit</div>
+            <h3>ISO 27001 &amp; Cyber Essentials Plus readiness</h3>
+            <p>
+              IT SME for ISO 27001 and Cyber Essentials Plus certification. Executed Vanta
+              and CrowdStrike remediation, planned access reviews, offboarding-within-SLA
+              tracking, MacOS upgrade campaigns, and evidence collection for audits.
+            </p>
+            <ul class="project-meta">
+              <li>Vanta</li><li>CrowdStrike</li><li>ISO 27001</li><li>CE+</li>
+            </ul>
+            <p class="project-impact"><strong>Impact:</strong> Certifications maintained on annual audits.</p>
+          </article>
+
+          <article class="project-card">
+            <div class="project-tag">Endpoint &amp; Asset</div>
+            <h3>Laptop refresh &amp; asset management</h3>
+            <p>
+              Directed laptop refresh planning and procurement across multiple PO cycles.
+              Managed device retrieval, reuse, wipe, and forecasting tied to project
+              staffing demand.
+            </p>
+            <ul class="project-meta">
+              <li>Jamf</li><li>Intune</li><li>Procurement</li><li>MDM</li>
+            </ul>
+            <p class="project-impact"><strong>Impact:</strong> Capacity ready for same-day onboarding waves.</p>
+          </article>
+
+          <article class="project-card">
+            <div class="project-tag">Legacy</div>
+            <h3>Enterprise email migration (O365 &rarr; G Suite)</h3>
+            <p>
+              Principal engineer for productivity tooling at a previous employer. Led the
+              company-wide migration from Office 365 to G Suite, transferring tens of TB
+              of email data while standing up unified video conferencing across global
+              offices on multiple continents.
+            </p>
+            <ul class="project-meta">
+              <li>Google Workspace</li><li>O365</li><li>Slack</li><li>Zoom</li>
+            </ul>
+            <p class="project-impact"><strong>Impact:</strong> Lower SaaS spend, unified collaboration stack.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
     <!-- ============ SKILLS ============ -->
-    <section id="skills" class="section section-alt">
+    <section id="skills" class="section">
       <div class="container">
         <p class="section-eyebrow">Skills</p>
         <h2 class="section-title">What I work with</h2>
@@ -147,111 +246,6 @@
               <li>Python (Google IT Automation)</li>
             </ul>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ HIGHLIGHTS / ACCOMPLISHMENTS ============ -->
-    <section id="projects" class="section">
-      <div class="container">
-        <p class="section-eyebrow">Selected accomplishments</p>
-        <h2 class="section-title">Recent highlights</h2>
-        <div class="project-grid">
-          <article class="project-card">
-            <div class="project-tag">Service Delivery</div>
-            <h3>High-volume IT service operations</h3>
-            <p>
-              Operate a high-volume service desk &mdash; personally resolving thousands
-              of tickets across IT Service Desk and Infrastructure ops each year while
-              leading a team handling many thousands more, sustaining service continuity
-              through hiring waves, transitions, and project ramp-ups.
-            </p>
-            <ul class="project-meta">
-              <li>Jira SM</li><li>SLA</li><li>Okta</li><li>Jamf</li>
-            </ul>
-            <p class="project-impact">
-              <strong>Impact:</strong>
-              No service disruption during two major program launches.<br />
-              Decommissioned legacy applications, including migration to a new HRIS.
-            </p>
-          </article>
-
-          <article class="project-card">
-            <div class="project-tag">Vendor &amp; Cost</div>
-            <h3>Vendor &amp; license optimization</h3>
-            <p>
-              Run an annual vendor renewal program covering 20+ contracts across the
-              SaaS portfolio &mdash; collaboration, security, identity, design, finance,
-              and developer tools. Drive license reductions, contract review, and tool
-              rationalization in partnership with Finance and business owners.
-            </p>
-            <ul class="project-meta">
-              <li>Renewals</li><li>Procurement</li><li>SaaS</li>
-            </ul>
-            <p class="project-impact"><strong>Impact:</strong> Six-figure annual SaaS savings without losing capability.</p>
-          </article>
-
-          <article class="project-card">
-            <div class="project-tag">Identity &amp; Access</div>
-            <h3>Identity &amp; access governance</h3>
-            <p>
-              Drove SSO enforcement (SAML &amp; OIDC), device-trust rollouts on critical
-              SaaS platforms, removal of stale accounts, and policy decisions on
-              personal-device access and temporary admin controls. Own access
-              administration across the company's core platforms &mdash; identity,
-              productivity, code, data, finance, and marketing tooling &mdash; including
-              quarterly access reviews on tier-1 apps. Background spans modern SaaS IAM
-              (Okta, Entra ID) and traditional directory services (LDAP, Active Directory).
-            </p>
-            <ul class="project-meta">
-              <li>Okta</li><li>Entra ID</li><li>SAML</li><li>OIDC</li><li>SCIM</li><li>Device Trust</li><li>LDAP</li><li>Active Directory</li>
-            </ul>
-            <p class="project-impact"><strong>Impact:</strong> Closed long-standing access-control gaps.</p>
-          </article>
-
-          <article class="project-card">
-            <div class="project-tag">Compliance &amp; Audit</div>
-            <h3>ISO 27001 &amp; Cyber Essentials Plus readiness</h3>
-            <p>
-              IT SME for ISO 27001 and Cyber Essentials Plus certification. Executed Vanta
-              and CrowdStrike remediation, planned access reviews, offboarding-within-SLA
-              tracking, MacOS upgrade campaigns, and evidence collection for audits.
-            </p>
-            <ul class="project-meta">
-              <li>Vanta</li><li>CrowdStrike</li><li>ISO 27001</li><li>CE+</li>
-            </ul>
-            <p class="project-impact"><strong>Impact:</strong> Certifications maintained on annual audits.</p>
-          </article>
-
-          <article class="project-card">
-            <div class="project-tag">Endpoint &amp; Asset</div>
-            <h3>Laptop refresh &amp; asset management</h3>
-            <p>
-              Directed laptop refresh planning and procurement across multiple PO cycles.
-              Managed device retrieval, reuse, wipe, and forecasting tied to project
-              staffing demand.
-            </p>
-            <ul class="project-meta">
-              <li>Jamf</li><li>Intune</li><li>Procurement</li><li>MDM</li>
-            </ul>
-            <p class="project-impact"><strong>Impact:</strong> Capacity ready for same-day onboarding waves.</p>
-          </article>
-
-          <article class="project-card">
-            <div class="project-tag">Legacy</div>
-            <h3>Enterprise email migration (O365 &rarr; G Suite)</h3>
-            <p>
-              Principal engineer for productivity tooling at a previous employer. Led the
-              company-wide migration from Office 365 to G Suite, transferring tens of TB
-              of email data while standing up unified video conferencing across global
-              offices on multiple continents.
-            </p>
-            <ul class="project-meta">
-              <li>Google Workspace</li><li>O365</li><li>Slack</li><li>Zoom</li>
-            </ul>
-            <p class="project-impact"><strong>Impact:</strong> Lower SaaS spend, unified collaboration stack.</p>
-          </article>
-
         </div>
       </div>
     </section>
@@ -357,9 +351,13 @@
       <div class="container">
         <p class="section-eyebrow">Certifications &amp; education</p>
         <h2 class="section-title">Credentials</h2>
+        <h3 class="credential-heading">Certifications</h3>
         <div class="cert-grid">
           <div class="cert-card"><strong>Jamf Certified Expert (CCE)</strong><span>Jamf</span></div>
           <div class="cert-card"><strong>Apple Certified Mac Technician</strong><span>Nova Works, NYC</span></div>
+        </div>
+        <h3 class="credential-heading">Professional development</h3>
+        <div class="cert-grid">
           <div class="cert-card"><strong>macOS Support Essentials</strong><span>Nova Works, NYC</span></div>
           <div class="cert-card"><strong>Google IT Automation with Python</strong><span>Coursera</span></div>
           <div class="cert-card"><strong>G Suite Administration Specialization</strong><span>Coursera</span></div>
@@ -367,6 +365,9 @@
           <div class="cert-card"><strong>Windows PowerShell v4.0 (Parts 1 &amp; 2)</strong><span>Microsoft WorkshopPLUS</span></div>
           <div class="cert-card"><strong>Office 365 Exchange Online: Admin &amp; Configuration</strong><span>Microsoft WorkshopPLUS</span></div>
           <div class="cert-card"><strong>Okta Administrator Training</strong><span>Okta</span></div>
+        </div>
+        <h3 class="credential-heading">Education</h3>
+        <div class="cert-grid">
           <div class="cert-card"><strong>B.A. Economics</strong><span>Baruch College, New York, NY</span></div>
         </div>
       </div>
@@ -378,12 +379,11 @@
         <p class="section-eyebrow">Contact</p>
         <h2 class="section-title">Let's talk</h2>
         <p class="lead contact-lead">
-          The fastest way to reach me is email &mdash; happy to chat about roles,
+          Connect with me on LinkedIn &mdash; happy to chat about roles,
           referrals, or interesting infrastructure problems.
         </p>
         <div class="contact-actions">
-          <a class="btn btn-primary" href="mailto:carlos@nietomail.com">carlos@nietomail.com</a>
-          <a class="btn btn-ghost" href="https://www.linkedin.com/in/carlos--nieto/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn-primary" href="https://www.linkedin.com/in/carlos--nieto/" target="_blank" rel="noopener">LinkedIn</a>
           <a class="btn btn-ghost" href="https://github.com/cnieto118" target="_blank" rel="noopener">GitHub</a>
         </div>
       </div>

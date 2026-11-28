@@ -18,9 +18,8 @@ Then visit http://localhost:8000.
 1. `index.html`
    - Replace **Your Name**, the hero copy, About text, Skills, Projects, Experience, Certifications, and Contact links.
    - Update the `<meta name="description">` and `<title>`.
-   - Update social links (`mailto:`, LinkedIn, GitHub, résumé file name).
-2. `styles.css` — change the accent colors at the top in `:root`:
-   - `--accent`, `--accent-2`, `--accent-grad` control the highlight color/gradient.
+   - Update social links (LinkedIn, GitHub, résumé file name).
+2. `styles.css` — adjust the colors at the top in `:root`, including `--accent` for highlights.
 3. Drop a `resume.pdf` next to `index.html` to make the "Download résumé" button work.
 
 ## Hosting options
